@@ -1,16 +1,57 @@
-# React + Vite
+# My Todos 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My first project built with **React**! 🚀
 
-Currently, two official plugins are available:
+This project is part of my journey into learning React and frontend development. I built a modern Todo application to practice React fundamentals, component architecture, state management, and creating responsive user interfaces.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- **Add Tasks:** Create tasks with a title and an optional caption.
+- **Edit Tasks:** Double-click a task title to edit it.
+- **Delete Tasks:** Remove tasks you no longer need.
+- **Mark as Completed:** Track completed and remaining tasks.
+- **Priority Levels:** Assign Low, Intermediate, or High priority.
+- **Priority Sorting:** Automatically organize tasks by priority.
+- **Filter Tasks:** View All, Active, or Completed tasks.
+- **Clear Completed:** Remove all completed tasks at once.
+- **Responsive Design:** A clean interface across different screen sizes.
+- **Dark Glass UI:** A modern dark theme with glassmorphism styling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the Oxlint configuration
+- React
+- Vite
+- JavaScript (ES6+)
+- Tailwind CSS
+- HTML5
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📚 What I Learned
+
+While building this project, I practiced:
+
+- Creating reusable React components.
+- Managing state with `useState`.
+- Passing data and functions through props.
+- Handling user events.
+- Rendering lists using `.map()`.
+- Filtering and sorting arrays.
+- Conditional rendering.
+- Working with controlled forms.
+- Styling components using Tailwind CSS.
+
+## 🎯 Future Improvements
+
+- Save tasks using Local Storage.
+- Add due dates and reminders.
+- Implement drag-and-drop task organization.
+- Continue improving accessibility and user experience.
+
+## 👨‍💻 About This Project
+
+This is my first React project and an important milestone in my frontend development journey.
+
+It represents my first steps toward building interactive applications and understanding how React works in practice.
+
+I'm excited to keep learning, improving, and building more projects!
+
+**Thanks for checking out my project!** ⭐
